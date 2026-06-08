@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAREhIREBIWEQ8QEBYYEBcYFRAXEhgSFhEYGhcXFRkYICggGB4lGxUVITEiJSkrLi4uFyAzODMyQyg5MC0BCgoKBQUFDgUFDisZExkrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrK//AABEIAOkA2AMBIgACEQEDEQH/xAAcAAEAAgIDAQAAAAAAAAAAAAAAAQgGBwIEBQP/xABAEAACAgADBQMJBgQGAgMAAAABAgADBAURBxIhMUEGE1EUIiMyYXGBkqEIQlJTkbFygsHRF0NiotLwk7MVM1T/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A0bERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAkRAiBEREBERAREQEREBERAREQEREBERAREQEREBERAREQERECRECIEREQEREBERAREQEREBERAREQESVUk6Aak8vHWeuOy2Yf8A48R/4bf7QPHierd2axyKWfCXqijViarAABzJJHCeVAREQEREBERAREQJEQIgRERAREQEREBERAREQEREBERA93sLl/lGYYOno+ITX3K28foDLigSs+wDLe9zQWkcMLRY4PTeYd2B+jsfhLMwMH2z5l3GU4nQ+dcFqX2942jf7d4/CVVM319pPMdKcHhgfXte1h/Am6v/ALG/SaFgRERAREQEREBERAkRAiBEREBERAREQERPrhsO9jLXWpex2ARVBLMx5AAcSYE4TCva611KXsdgEVQSxY8gBN5dndhNJoRsddYuJYautZTcQHkupHnEDmeWv6nI9lezVMtUYjEAPj3Xj1WpTzVPFvFvgPbseBqn/AfLfzsR+tf/ABmEbSuxWT5VXurdfbjLB6Kver0Ufjs4cF9nM/rNq7TNoVOVVbilbMdYutVf4Ry37PBfAddJWDNMwuxNj332G26xtXYniT/QewcBA6pkREDff2bcu3acXiSONliVj3IpJ0+LfSbomDbFsv7nKcN43b1p/nc6fQCZyYFbdveZLZmiVnzq8NSgYA6Hzm3mA8DoRMh7J7LslzLDriMNiMRoeDoWq30fqrjTn9Dzmq+3eZeU5hjLuYfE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">
+    <title>Albaraa ammar</title>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">baraa</a>
+        <nav class="navigation">
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <section class="main">
+        <div>
+            <h2>Hello, I'm baraa<br><span>Content Creator</span></h2>
+            <h3>I build life changing courses</h3>
+            <a href="#projects" class="main-btn">View my work</a>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cards" id="services">
+        <h2 class="title">Services</h2>
+        <div class="content">
+            <div class="card">
+                <div class="icon">
+                    <i class="fas fa-edit"></i>
+                </div>
+                <div class="info">
+                    <h3>Script Writing</h3>
+                    <p>Research and write scripts for different topics that can then be directly recorded for video production</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="icon">
+                    <i class="fas fa-video"></i>
+                </div>
+                <div class="info">
+                    <h3>Video Production</h3>
+                    <p>Record and shoot videos taking into consideration proper settings, followed by production & post-production work</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="info">
+                    <h3>Curriculum Development</h3>
+                    <p>Develop complete curriculums for various technical topics to produce digital transformative courses</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2 class="title">Projects</h2>
+        <div class="content">
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="تنزيل (10).jfif" />
+                </div>
+                <div class="project-info">
+                    <p class="project-category">Script Writing & Video Production</p>
+                    <strong class="project-title">
+                        <span>Dev Books</span>
+                        <a href="https://www.youtube.com/watch?v=5HUC4UrOUCI&list=PLknwEmKsW8Otkp3ax3DWDWQufKy4RirWO&index=1" class="more-details">More details</a>
+                    </strong>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="hq720.jpg" />
+                </div>
+                <div class="project-info">
+                    <p class="project-category">Script Writing & Video Production</p>
+                    <strong class="project-title">
+                        <span>Dev Books</span>
+                        <a href="https://www.youtube.com/watch?v=GKdA-G1D7iQ" class="more-details">More details</a>
+                    </strong>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="تنزيل (12).jfif" />
+                </div>
+                <div class="project-info">
+                    <p class="project-category">Script Writing & Video Production</p>
+                    <strong class="project-title">
+                        <span>Dev Books</span>
+                        <a href="https://www.youtube.com/watch?v=8uf6lp-TkL8&list=PLknwEmKsW8Otkp3ax3DWDWQufKy4RirWO&index=2" class="more-details">More details</a>
+                    </strong>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images (7).jfif" />
+                </div>
+                <div class="project-info">
+                    <p class="project-category">Script Writing & Video Production</p>
+                    <strong class="project-title">
+                        <span>Dev Books</span>
+                        <a href="https://www.youtube.com/watch?v=v2jP362A86A&list=PLknwEmKsW8Otkp3ax3DWDWQufKy4RirWO&index=3" class="more-details">More details</a>
+                    </strong>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="maxresdefault.jpg" />
+                </div>
+                <div class="project-info">
+                    <p class="project-category">Script Writing & Video Production</p>
+                    <strong class="project-title">
+                        <span>Dev Books</span>
+                        <a href="https://www.youtube.com/watch?v=JkeyKeK3V24" class="more-details">More details</a>
+                    </strong>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="hq720 (1).jpg" />
+                </div>
+                <div class="project-info">
+                    <p class="project-category">Script Writing & Video Production</p>
+                    <strong class="project-title">
+                        <span>Internet</span>
+                        <a href="https://www.youtube.com/watch?v=a8WQsTNsmoM" class="more-details">More details</a>
+                    </strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cards contact" id="contact">
+        <h2 class="title">Let's work together</h2>
+        <div class="content">
+            <div class="card">
+                <div class="icon">
+                    <i class="fas fa-phone"></i>
+                </div>
+                <div class="info">
+                    <h3>Phone</h3>
+                    <p>+20122222222</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <div class="info">
+                    <h3>Email</h3>
+                    <p>baraa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <p class="footer-title">Copyrights @ <span>baraa ammar</span></p>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>
